@@ -30,7 +30,7 @@ only the permitted `cstdio` header.
 
 ## Local validation
 
-Build with `cmake . && make`, then run `python3 tests/test_solution.py`.
+Build with `make`, then run `python3 tests/test_solution.py`.
 The suite checks the statement sample, empty actions, 150 deterministic
 randomized traces against a direct set-based simulator, and a 500,000-operation
 case. Random traces cover cancellations, repeated floors, direction changes,
